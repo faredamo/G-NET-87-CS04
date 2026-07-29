@@ -1,4 +1,7 @@
-﻿namespace G_NET_87_CS04
+﻿using System.Diagnostics;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace G_NET_87_CS04
 {
     internal class Program
     {
@@ -53,21 +56,35 @@
         // {
         // prices[0] -= 5;
         // }
-         #endregion
+        #endregion
 
         #region Task 5
         //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.Call it and print pages afterward.How is the result different from question 5?
+        //static void Main()
+        //{
+        //AddBonusPagesByRef(ref pages);
+
+        // Console.WriteLine(pages);
+        // }
+        // static void AddBonusPagesByRef(ref int pages)
+        //  {
+        //  pages += 50;
+        //  }
+        #endregion
+
+        #region Task 6
+        //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Length afterward.
         static void Main()
         {
-            int pages = 400;
+            double[] prices = {25.5, 40.0};
 
-            AddBonusPagesByRef(ref pages);
+            ReplaceArray(ref prices);
 
-            Console.WriteLine(pages);
+            Console.WriteLine(prices.Length);
         }
-        static void AddBonusPagesByRef(ref int pages)
+        static void ReplaceArray(ref double[] prices)
         {
-            pages += 50;
+            prices = new double[] {10.0, 12.5, 15.0};
         }
         #endregion
     }
