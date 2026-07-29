@@ -24,17 +24,34 @@
 
         #region Task 3
         //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward.What do you expect to see, and why?
+        //static void Main()
+        //{
+        //int pages = 400;
+
+        //AddBonusPages(pages);
+
+        // Console.WriteLine(pages);
+        //}
+        //static void AddBonusPages(int pages)
+        //{
+        //pages += 50;
+        //}
+        #endregion
+
+        #region Task 4
+        //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to see, and why?
         static void Main()
         {
-            int pages = 400;
+            double[] prices = { 25.5, 40.0 };
 
-            AddBonusPages(pages);
+            ApplyDiscount(prices);
 
-            Console.WriteLine(pages);
+            Console.WriteLine(prices[0]);
         }
-        static void AddBonusPages(int pages)
+
+        static void ApplyDiscount(double[] prices)
         {
-            pages += 50;
+            prices[0] -= 5;
         }
         #endregion
     }
