@@ -13,5 +13,13 @@
             Console.WriteLine("Welcome to the Library!");
         }
             #endregion
+
+            #region Task 2
+            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code"
+        static void PrintBookTitle(string title)
+        {
+            Console.WriteLine("Book title: " + title);
+        }
+            #endregion
     }
 }
